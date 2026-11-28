@@ -8,6 +8,7 @@
 <!-- LOGS:START -->
 ```sh
 $ git log --oneline -8
+7fe9dad  AdrianTuci1   feat(profile): pixel skin with live latest-logs
 9fc3961  dsa-study     Solve: run practice tests, live syntax highlighting…
 ff383d2  dsa-study     Docs: remove stale build/static-server notes
 416c762  dsa-study     Docs: practice source and public GHCR image
@@ -15,7 +16,6 @@ ff383d2  dsa-study     Docs: remove stale build/static-server notes
 d4b4899  dsa-study     DSA study app: file-driven drills, solve workspace,…
 c5f8b5c  goble         Merge pull request #34 from AdrianTuci1/feat/deskto…
 9238ebc  goble         fix(ui): black content surfaces, grey shell material
-22ab05b  goble         fix(ui): black side-panel surface, bubble right ins…
 ```
 <!-- LOGS:END -->
 
