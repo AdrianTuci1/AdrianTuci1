@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Refresh the commit log rendered on the monitor inside assets/scene.svg."""
+import hashlib
 import os
 import re
 import sys
@@ -38,11 +39,18 @@ def main():
         print("no commits fetched; leaving scene unchanged")
         return
     out = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: block(commits), src, flags=re.S)
-    if out != src:
-        open(path, "w", encoding="utf-8").write(out)
-        print("scene logs refreshed")
-    else:
+    if out == src:
         print("scene logs unchanged")
+        return
+    data = out.encode("utf-8")
+    open(path, "wb").write(data)
+    ver = hashlib.sha1(data).hexdigest()[:8]
+    readme = os.path.join(os.path.dirname(HERE), "README.md")
+    r = open(readme, encoding="utf-8").read()
+    r2 = re.sub(r"assets/scene\.svg\?v=[0-9a-f]+", f"assets/scene.svg?v={ver}", r)
+    if r2 != r:
+        open(readme, "w", encoding="utf-8").write(r2)
+    print("scene logs refreshed")
 
 
 if __name__ == "__main__":
