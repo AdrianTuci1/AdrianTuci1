@@ -22,10 +22,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Refresh latest logs block
+      - name: Refresh the monitor log inside the scene
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate.py --logs-only
+        run: python3 scripts/scene.py
 
       - name: Commit changes
         run: |
@@ -35,6 +35,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: refresh latest logs"
+          git add assets/scene.svg
+          git commit -m "chore: refresh commit log on scene monitor"
           git push
