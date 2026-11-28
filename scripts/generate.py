@@ -463,6 +463,9 @@ def readme_html(u, stats, projects, commits):
 
 def update_logs_only(readme_path):
     commits = fetch_commits(12)
+    if not commits:
+        print("no commits fetched; leaving latest logs unchanged")
+        return
     block = f"{LOGS_START}\n{logs_block(commits)}\n{LOGS_END}"
     src = open(readme_path, encoding="utf-8").read()
     new = re.sub(re.escape(LOGS_START) + r".*?" + re.escape(LOGS_END), lambda m: block, src, flags=re.S)
