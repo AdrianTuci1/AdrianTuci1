@@ -306,7 +306,7 @@ def pattern(seed, color, x0, y0, cell=11, n=8):
 
 def render_banner(u):
     name = (u["name"] or u["login"]).upper()
-    meta = "Rust developer"
+    meta = "Software engineer"
     if u["location"]:
         meta += " · " + u["location"]
     if u["company"]:
@@ -347,7 +347,7 @@ def render_about(u, stars, avatar_b64, avatar_mime):
 <rect x="0" y="0" width="1000" height="240" rx="16" fill="{CARD}" stroke="{BORDER}"/>
 <text x="40" y="55" font-family="{FONT}" font-size="19" font-weight="bold" letter-spacing="4" fill="{GREEN}">&gt; ABOUT</text>
 <text x="38" y="122" font-family="{FONT}" font-size="44" font-weight="bold" fill="{TEXT}">{esc(u['name'])}</text>
-<text x="38" y="164" font-family="{FONT}" font-size="19" fill="{TEXT}">Rust developer. Working on goble right now.</text>
+<text x="38" y="164" font-family="{FONT}" font-size="19" fill="{TEXT}">Software engineer. Working on goble right now.</text>
 <text x="38" y="208" font-family="{FONT}" font-size="15.5" fill="{MUTED}">{esc(meta_line)}</text>
 {avatar}
 """
