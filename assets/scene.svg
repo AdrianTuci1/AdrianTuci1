@@ -309,34 +309,34 @@
   </g>
   <path d="M598 486 L590 594" stroke="#4a5361" stroke-width="3" opacity="0.45"/>
 
-  <!-- ======================= CAT (bottom right, back to viewer) ======================= -->
-  <ellipse cx="1080" cy="700" rx="88" ry="12" fill="#000000" opacity="0.22"/>
+  <!-- ======================= CAT (bottom right, lying down) ======================= -->
+  <ellipse cx="1092" cy="694" rx="104" ry="13" fill="#7f9a76"/>
+  <ellipse cx="1092" cy="694" rx="80" ry="8" fill="#6f8a67"/>
+  <ellipse cx="1092" cy="700" rx="82" ry="8" fill="#000000" opacity="0.18"/>
   <g class="cat">
     <!-- tail -->
-    <path class="tail" d="M1132 688 Q1206 702 1192 652 Q1182 614 1150 630" fill="none" stroke="#d98a4a" stroke-width="20" stroke-linecap="round"/>
-    <!-- body -->
-    <path d="M1008 700 Q1000 636 1032 598 Q1058 570 1080 570 Q1102 570 1128 598 Q1160 636 1152 700 Z" fill="#d98a4a"/>
-    <ellipse cx="1072" cy="632" rx="40" ry="48" fill="#e9b884" opacity="0.45"/>
-    <!-- back stripes -->
-    <g stroke="#b9722f" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.5">
-      <path d="M1048 612 Q1080 602 1112 612"/>
-      <path d="M1042 640 Q1080 630 1118 640"/>
-      <path d="M1044 668 Q1080 658 1116 668"/>
-    </g>
-    <!-- head (back of head) -->
-    <circle cx="1080" cy="560" r="46" fill="#d98a4a"/>
-    <!-- ears -->
-    <polygon points="1044 540 1034 496 1078 528" fill="#d98a4a"/>
-    <polygon points="1049 534 1043 510 1068 528" fill="#c97b4a"/>
-    <polygon points="1116 540 1126 496 1082 528" fill="#d98a4a"/>
-    <polygon points="1111 534 1117 510 1092 528" fill="#c97b4a"/>
-    <!-- head markings -->
+    <path class="tail" d="M1146 678 Q1198 686 1192 656 Q1186 636 1162 641" fill="none" stroke="#d98a4a" stroke-width="10" stroke-linecap="round"/>
+    <!-- body, sprawled low on the floor -->
+    <path d="M1038 692 Q1028 666 1048 652 Q1068 642 1096 642 Q1128 642 1144 658 Q1156 670 1148 692 Z" fill="#d98a4a"/>
+    <ellipse cx="1132" cy="668" rx="24" ry="21" fill="#d98a4a"/>
+    <!-- light along the back -->
+    <ellipse cx="1092" cy="654" rx="44" ry="11" fill="#e9b884" opacity="0.38"/>
+    <!-- tabby stripes -->
     <g stroke="#b9722f" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.5">
-      <path d="M1062 530 Q1080 524 1098 530"/>
-      <path d="M1060 544 Q1080 538 1100 544"/>
+      <path d="M1066 646 Q1094 640 1122 646"/>
+      <path d="M1060 660 Q1094 654 1128 660"/>
+      <path d="M1066 674 Q1094 668 1122 674"/>
     </g>
+    <!-- front paw -->
+    <ellipse cx="1028" cy="684" rx="13" ry="6" fill="#e9b884"/>
+    <!-- head, turned away (back of the head) -->
+    <circle cx="1044" cy="646" r="21" fill="#d98a4a"/>
+    <polygon points="1027 632 1024 612 1041 630" fill="#d98a4a"/>
+    <polygon points="1029 629 1027 617 1038 629" fill="#c97b4a"/>
+    <polygon points="1061 629 1065 612 1048 633" fill="#d98a4a"/>
+    <polygon points="1058 629 1061 617 1050 631" fill="#c97b4a"/>
     <!-- collar + bell -->
-    <path d="M1052 592 Q1080 606 1108 592" fill="none" stroke="#b5453a" stroke-width="7"/>
-    <circle cx="1080" cy="602" r="6" fill="#f0c040"/>
+    <path d="M1036 664 Q1046 670 1056 664" fill="none" stroke="#b5453a" stroke-width="5"/>
+    <circle cx="1046" cy="670" r="4" fill="#f0c040"/>
   </g>
 </svg>
