@@ -245,6 +245,7 @@
   <!-- SCREEN_LOGS:END -->
   <rect class="cursor" x="688" y="246" width="7" height="12" fill="#4af626"/>
   <rect class="cursor" x="688" y="246" width="7" height="12" fill="#4af626"/>
+  <rect class="cursor" x="688" y="246" width="7" height="12" fill="#4af626"/>
   <polygon points="524,218 620,218 560,394 524,394" fill="#ffffff" opacity="0.045"/>
   <rect x="648" y="406" width="28" height="28" fill="#0b0d12"/>
   <rect x="596" y="434" width="132" height="10" rx="5" fill="#0b0d12"/>
