@@ -8,6 +8,7 @@
 <!-- LOGS:START -->
 ```sh
 $ git log --oneline -8
+fc33b9e  AdrianTuci1   chore: guard logs refresh and bump actions
 7fe9dad  AdrianTuci1   feat(profile): pixel skin with live latest-logs
 9fc3961  dsa-study     Solve: run practice tests, live syntax highlighting…
 ff383d2  dsa-study     Docs: remove stale build/static-server notes
@@ -15,7 +16,6 @@ ff383d2  dsa-study     Docs: remove stale build/static-server notes
 383e118  dsa-study     README: point at the published repository
 d4b4899  dsa-study     DSA study app: file-driven drills, solve workspace,…
 c5f8b5c  goble         Merge pull request #34 from AdrianTuci1/feat/deskto…
-9238ebc  goble         fix(ui): black content surfaces, grey shell material
 ```
 <!-- LOGS:END -->
 
